@@ -227,7 +227,7 @@ Icons vary by make/model — confirm with your owner’s manual.
 
 **File:** `pinterest-dashboard-warning-lights-chart.png`（与 Pin 7 同图，可重发）  
 **Destination link:** https://warninglightfinder.com/dashboard-warning-lights-chart/  
-**动机：** 11-26 GSC — 图页 7d **11**/1,745（展↑点软）；`with pictures` 28d **11/943**；距 Pin 7（10-27）约 1 个月。
+**动机：** 11-30 GSC — 图页 7d **24**/2,237（↑13）；词 `with pictures` **4/377** 周第一；距 Pin 7（10-27）约 1 个月 — 顺势加推。
 
 **Title:**
 ```

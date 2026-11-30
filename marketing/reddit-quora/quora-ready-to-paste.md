@@ -1,7 +1,7 @@
 # Quora 一键复制 — 问题 + 回答
 
 > 你手动发布即可。建议 **每天 1–2 条**，链接放在文末当 reference，不要每条都带链。  
-> **进度（2026-11-27）：** #1–3、#5–34 ✅ · #4 ⛔ · Reddit #1–10 ✅ · Pin 8 ⏳
+> **进度（2026-11-30）：** #1–3、#5–35 ✅ · #4 ⛔ · Reddit #1–10 ✅ · Pin 8 ⏳
 
 ---
 
@@ -9,6 +9,7 @@
 
 | 优先级 | 主题 | 状态 |
 |--------|------|------|
+| **35** | temperature warning light / coolant symbol（冷却液符号） | ✅ **2026-11-30 已发** |
 | **34** | red exclamation point on dashboard（刹车符号） | ✅ **2026-11-27 已发** |
 | **33** | oil pressure on while driving / dipstick OK（油压） | ✅ **2026-11-20 已发** |
 | **32** | battery/disconnect → power steering light（动力转向） | ✅ **2026-11-18 已发** |
@@ -42,6 +43,48 @@
 | 5 | 油压灯（有油还亮） | ✅ 2026-06-11 已发 |
 | 6 | ABS + 刹车灯 | ✅ 2026-06-12 已发 |
 | **8** | 电瓶灯行驶中闪烁 | ✅ 2026-07-06 已发 |
+
+---
+
+## 3️⃣5️⃣ temperature warning light / coolant symbol ✅ 已发（2026-11-30）
+
+**问题：** What does the temperature warning light mean on a car?  
+**链接：** https://www.quora.com/What-does-the-temperature-warning-light-mean-on-a-car  
+**答案：** https://www.quora.com/What-does-the-temperature-warning-light-mean-on-a-car/answer/Chen-Xiaochun  
+**链到：** `coolant-temperature-warning-light`  
+**动机：** 11-30 GSC — 冷却液 7d **3**/1,464；词 `coolant symbol` **0/40**；`engine coolant symbol on cap` 已有点。与 #11（on/off）、#30（overheating后果）错开，专讲「温度警告灯 = 冷却液/温度计符号」。
+
+<details>
+<summary>已发回答（备查，勿重复发）</summary>
+
+```
+The temperature warning light is the coolant symbol — usually a thermometer standing in liquid (people also call it the engine coolant symbol or antifreeze light).
+
+Color matters:
+• Red / hot while driving → engine may be overheating. Pull over safely, shut off, and let it cool before opening anything. Do not limp many miles.
+• Blue / cold (on some cars) → engine still warming up; ease off hard load until it goes out.
+• Separate reservoir / float icon on some cars → low coolant level, not necessarily already hot — still check soon when cool.
+
+Quick checklist when the red coolant / temperature light is on:
+1. Stop safely; watch for steam or a sweet coolant smell.
+2. Wait 15–30 minutes before touching the radiator or reservoir cap (pressurized hot coolant burns).
+3. Check reservoir level only when cool; look for leaks under the car.
+4. If the gauge climbs into the red or steam appears, tow — don’t keep driving.
+
+Don’t confuse:
+• Same thermometer artwork on the radiator/reservoir cap = fill-point label, not a live dash warning
+• Check-engine outline ≠ temperature/overheat light
+• Oil-can (especially red while driving) = oil pressure — different emergency
+
+More on the coolant symbol / temperature warning light:
+https://warninglightfinder.com/symbols/coolant-temperature-warning-light/
+
+Is yours a red thermometer, a blue cold light, or a separate low-coolant reservoir icon?
+```
+
+</details>
+
+**备注：** 观察约 1–3 周（至 ~12-21）。下次可 Pin 8 回推图页。
 
 ---
 
@@ -79,7 +122,7 @@ Is yours a circle with ! in the middle, or a triangle with ! (general caution �
 
 </details>
 
-**备注：** 观察约 1–3 周（至 ~12-18）。下次可 Pin 8 回推图页或冷却液外链。
+**备注：** 观察约 1–3 周（至 ~12-18）。11-30：刹车 7d 已破 0（2/943）；#35 ✅。下次 Pin 8。
 
 ---
 

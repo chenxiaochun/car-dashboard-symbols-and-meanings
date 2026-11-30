@@ -905,13 +905,13 @@ export const guides: SymbolGuide[] = [
   {
     pageSlug: "coolant-temperature-warning-light",
     symbolSlug: "coolant-temperature-warning",
-    title: "Coolant Temperature Warning Light Meaning — Thermometer Symbol & When to Stop",
+    title: "Coolant Symbol Meaning — Temperature Warning Light & When to Stop",
     metaDescription:
-      "Coolant warning light / engine coolant symbol (thermometer) usually means overheating risk. Stop safely, cool down, check level — antifreeze light tips included.",
+      "Coolant symbol (thermometer / engine coolant symbol) usually means overheating risk. Stop safely, cool down, check level — antifreeze light and radiator-cap icon tips included.",
     eyebrow: "Red engine warning",
-    h1: "Coolant Temperature Warning Light Meaning",
+    h1: "Coolant Symbol / Temperature Warning Light Meaning",
     summary:
-      "The coolant temperature warning light (thermometer / engine coolant symbol) means the engine may be overheating — or, on some cars, that coolant level is low. Drivers also call it the antifreeze light. Stop safely, let the engine cool, and check level only when it is safe. A light that comes on and off still deserves a cooling-system check.",
+      "The coolant symbol — usually a thermometer in liquid, also called the engine coolant symbol or antifreeze light — means the engine may be overheating or, on some cars, that coolant level is low. Stop safely, let the engine cool, and check level only when it is safe. A light that comes on and off still deserves a cooling-system check.",
     colorText: "Red",
     canDriveText: "No. Stop safely.",
     urgency: "High",
@@ -925,6 +925,11 @@ export const guides: SymbolGuide[] = [
         title: "Low coolant light vs temperature / overheat light",
         body:
           "Some vehicles have a separate low-coolant icon (often a reservoir or float symbol) that means the overflow tank is low — not necessarily that the engine is already overheating. A temperature / overheat light (thermometer) means the system thinks coolant is too hot. Both matter: low coolant can become overheating within minutes. Check your owner's manual artwork if you are unsure which icon you have, then check reservoir level only when the engine is cool."
+      },
+      {
+        title: "Coolant symbol on the dash vs on the radiator / reservoir cap",
+        body:
+          "The same thermometer-in-liquid artwork often appears on the radiator or coolant-reservoir cap — that marks the cooling-system fill point, not a live warning. On the dashboard, a lit coolant symbol (especially red) is an active temperature or level warning while you drive. Do not open a pressurized radiator or reservoir cap when the engine is hot, even if the cap itself shows the coolant symbol."
       },
       {
         title: "What to do first",
@@ -961,6 +966,11 @@ export const guides: SymbolGuide[] = [
     ],
     faqs: [
       {
+        question: "What does the coolant symbol mean?",
+        answer:
+          "The coolant symbol is usually a thermometer standing in liquid (sometimes called the engine coolant symbol). On the dashboard it warns that coolant temperature may be too high or — on some cars with a separate reservoir icon — that coolant level is low. Treat a red coolant symbol while driving as stop-safely-soon, not finish-the-trip."
+      },
+      {
         question: "What does the engine coolant temperature light mean?",
         answer:
           "It is an overheating / cooling-system warning. A steady red temperature light while driving means pull over safely, shut the engine off, and let it cool before opening anything in the cooling system. Continuing to drive can damage the head gasket or warp the head within minutes."
@@ -969,6 +979,11 @@ export const guides: SymbolGuide[] = [
         question: "What does the engine coolant symbol on the dashboard mean?",
         answer:
           "The engine coolant symbol is usually a thermometer in liquid (or a similar temperature icon). It means the cooling system thinks temperature is too high or — on some cars with a separate reservoir icon — coolant level is low. Treat a red thermometer while driving as stop-safely-soon, not finish-the-trip."
+      },
+      {
+        question: "What does the coolant symbol on the radiator or reservoir cap mean?",
+        answer:
+          "On the radiator or coolant-reservoir cap, the coolant symbol marks the cooling-system fill point — it is labeling the cap, not a dashboard warning. Never open that pressurized cap when the engine is hot. A lit coolant / thermometer symbol on the dash while driving is the active overheating or low-coolant warning."
       },
       {
         question: "What does an antifreeze light on the dash mean?",

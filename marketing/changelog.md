@@ -5,6 +5,28 @@
 
 ---
 
+## 2026-11-30
+
+### seo — GSC 自查 + 冷却液贴 `coolant symbol`；Quora #35 / Pin 8 待发
+
+**全站 28d：** **332 / 7.23万 / 0.5% / 7.7**（↑ 11-27：290 / 6.58万）  
+**全站 7d：** **124 / 2.22万 / 0.6% / 7.5**（↑87；点/展/CTR 全升）  
+数据约至 **11/28**，上次更新约 3 小时前。
+
+**页面 7d：** TC 47 · 图页 **24**/2,237（翻倍）· 变速箱 **16** · TPMS 8 · 气囊 7 · 低油 4/2,227 · **冷却液 3**/1,464 · 油压 3 · **刹车 2**/943（破 0）· oil-level **0**/333  
+**词 7d：** with pictures **4/377** · **`coolant symbol` 0/40** · `engine coolant symbol on cap` 1/15 · low fuel level 0/85
+
+**站内：** 冷却液 title →「Coolant Symbol Meaning…」；新节 dash vs radiator/cap；FAQ 补 exact `coolant symbol` + 水箱盖；sitemap `siteLastModified` → **2026-11-30**
+
+**Quora #35：** ✅ temperature warning → 冷却液  
+https://www.quora.com/What-does-the-temperature-warning-light-mean-on-a-car/answer/Chen-Xiaochun  
+**Pin 8：** 仍 ⏳
+
+**文件：** `lib/guides.ts` · `app/sitemap.ts` · `paste-today.md` · `quora-ready-to-paste.md` · `pinterest/captions.md`  
+**备注：** #34 刹车已破 0；#35 已发。部署后 IndexNow 冷却液。Pin 8 / 低油 / oil-level 下次。
+
+---
+
 ## 2026-11-27
 
 ### seo — GSC 自查 + Quora #34 ✅（刹车 / 红感叹号）
