@@ -5,6 +5,44 @@
 
 ---
 
+## 2026-12-10
+
+### seo — GSC 自查；外链 Pin 8 + Quora #36（冷却液）；站内不动
+
+**全站 28d：** **434 / 8.93万 / 0.5% / 7.8**（↑ 12-07：388 / 8.38万）  
+**全站 7d：** **148 / 2.87万 / 0.5% / 8**（↑136；排名持平）  
+数据约至 **12/7**，上次更新约 3.5 小时前。
+
+**页面 7d：** TC 49 · 图页 **35**/4,370（↑26；展点双升）· 变速箱 13 · **低油 12**/2,084（↑6）· TPMS 7 · 油压 5 · 动力转向 5 · 气囊 4/1,710 · CEL 4 · **冷却液 3**/2,010@**13.7**（CTR 0.1%）· 刹车掉出 Top10  
+**词 7d：** with pictures **4/330** · squiggly 簇 · transmission light symbol 1/61 · low fuel warning light 1/51
+
+**站内：** 不动（冷却液 #35/title 观察到 ~12-21）  
+**外链：** **Pin 8 ✅** https://www.pinterest.com/pin/1055249756461666280/ · **Quora #36 ✅** https://www.quora.com/What-do-you-do-when-the-coolant-temperature-light-comes-on/answer/Chen-Xiaochun
+
+**文件：** `paste-today.md` · `quora-ready-to-paste.md` · `pinterest/captions.md`  
+**备注：** 图页/低油好转；冷却液仍最大 CTR 坑 → 外链已发。
+
+---
+
+## 2026-12-07
+
+### seo — GSC 自查 + Pin 8 回推图页（站内不大改）
+
+**全站 28d：** **388 / 8.38万 / 0.5% / 7.8**（↑ 11-30：332 / 7.23万；排名略软 7.7→7.8）  
+**全站 7d：** **136 / 2.78万 / 0.5% / 8**（↑124 / ↑2.22万；CTR 0.6→0.5；排名 7.5→**8**）  
+数据约至 **12/4**，上次更新约 3–3.5 小时前。
+
+**页面 7d：** TC **51**/9,201 · 图页 **26**/3,489（展大涨、点≈）· 变速箱 **18**/1,411 · 低油 **6**/2,174 · **刹车 5**/1,492（↑2）· CEL 5 · 冷却液 **4**/1,895@**13.6** · 气囊 4 · TPMS 4 · 油压 3  
+**词 7d：** with pictures **4/365** · squiggly 簇有点 · transmission light symbol 1/49 · brake symbol 1/12 · low fuel warning light 1/33
+
+**站内：** 不大改（冷却液 #35/title 观察到 ~12-21；低油精确词继续停追）  
+**Pin 8：** 草稿已在 Chrome 填好（图/标题/链接/图板）；Pinterest 拦截自动「发布」→ **请你点一次红色「发布」**
+
+**文件：** `paste-today.md` · `pinterest/captions.md` · `quora-ready-to-paste.md`  
+**备注：** #34 刹车周点续升；图页 CTR 软 → 外链优先 Pin 8。
+
+---
+
 ## 2026-11-30
 
 ### seo — GSC 自查 + 冷却液贴 `coolant symbol`；Quora #35 / Pin 8 待发

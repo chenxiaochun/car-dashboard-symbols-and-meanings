@@ -1,7 +1,7 @@
 # Quora 一键复制 — 问题 + 回答
 
 > 你手动发布即可。建议 **每天 1–2 条**，链接放在文末当 reference，不要每条都带链。  
-> **进度（2026-11-30）：** #1–3、#5–35 ✅ · #4 ⛔ · Reddit #1–10 ✅ · Pin 8 ⏳
+> **进度（2026-12-10）：** #1–3、#5–36 ✅ · #4 ⛔ · Reddit #1–10 ✅ · **Pin 8 ✅**
 
 ---
 
@@ -9,6 +9,7 @@
 
 | 优先级 | 主题 | 状态 |
 |--------|------|------|
+| **36** | coolant temperature light comes on — what to do（冷却液行动） | ✅ **2026-12-10 已发** |
 | **35** | temperature warning light / coolant symbol（冷却液符号） | ✅ **2026-11-30 已发** |
 | **34** | red exclamation point on dashboard（刹车符号） | ✅ **2026-11-27 已发** |
 | **33** | oil pressure on while driving / dipstick OK（油压） | ✅ **2026-11-20 已发** |
@@ -43,6 +44,42 @@
 | 5 | 油压灯（有油还亮） | ✅ 2026-06-11 已发 |
 | 6 | ABS + 刹车灯 | ✅ 2026-06-12 已发 |
 | **8** | 电瓶灯行驶中闪烁 | ✅ 2026-07-06 已发 |
+
+---
+
+## 3️⃣6️⃣ coolant temperature light comes on — what to do ✅ 已发（2026-12-10）
+
+**问题：** What do you do when the coolant temperature light comes on?  
+**链接：** https://www.quora.com/What-do-you-do-when-the-coolant-temperature-light-comes-on  
+**答案：** https://www.quora.com/What-do-you-do-when-the-coolant-temperature-light-comes-on/answer/Chen-Xiaochun  
+**链到：** `coolant-temperature-warning-light`  
+**动机：** 12-10 GSC — 冷却液 7d **3**/2,010 · CTR **0.1%** · 均排 **13.7**；#35 讲符号含义，本条专讲「亮了怎么做」。与 #11（on/off）、#30（overheating后果）错开。
+
+**回答（复制粘贴）：**
+
+```
+Treat a red coolant / temperature light (thermometer-in-liquid symbol) as stop-soon — not keep driving and hope.
+
+Do this in order:
+1. Ease off; turn A/C off. If safe, heater on high can pull a little heat from the engine while you find a spot.
+2. Pull over safely and shut the engine off. Idling while already hot can still cook it.
+3. Watch for steam or a sweet coolant smell. Do not open the radiator/reservoir cap while hot — wait 15–30+ minutes.
+4. When cool, check the reservoir level (and look under the car for leaks). Top only with the correct coolant mix if you know the type.
+5. If the light returns, the gauge climbs to H, or you see steam again — tow. Water pump, thermostat, fan, or a leak often needs a shop.
+
+Don’t confuse:
+• Blue thermometer (on some cars) at cold start = still warming up, not an overheat emergency
+• Separate low-coolant reservoir / float icon = level warning; still check soon when cool
+• Same thermometer art on the radiator/cap = fill-point label, not a live dash light
+• Red oil-can while driving = oil pressure — different stop-now problem
+
+More on the coolant / temperature warning light symbol and first steps:
+https://warninglightfinder.com/symbols/coolant-temperature-warning-light/
+
+Was yours red while driving, blue at startup, or a separate low-coolant icon?
+```
+
+**备注：** ✅ 已发。观察至 ~12-31。同日 Pin 8 ✅。
 
 ---
 
@@ -84,7 +121,7 @@ Is yours a red thermometer, a blue cold light, or a separate low-coolant reservo
 
 </details>
 
-**备注：** 观察约 1–3 周（至 ~12-21）。下次可 Pin 8 回推图页。
+**备注：** 观察约 1–3 周（至 ~12-21）。12-07：优先发 Pin 8 回推图页。
 
 ---
 

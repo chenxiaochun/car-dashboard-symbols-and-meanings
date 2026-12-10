@@ -223,11 +223,12 @@ Icons vary by make/model — confirm with your owner’s manual.
 
 ---
 
-## Pin 8 — Dashboard Chart（with pictures 再推）⏳ 待发
+## Pin 8 — Dashboard Chart（with pictures 再推）✅ 已发（12-10）
 
+**Pin URL:** https://www.pinterest.com/pin/1055249756461666280/  
 **File:** `pinterest-dashboard-warning-lights-chart.png`（与 Pin 7 同图，可重发）  
 **Destination link:** https://warninglightfinder.com/dashboard-warning-lights-chart/  
-**动机：** 11-30 GSC — 图页 7d **24**/2,237（↑13）；词 `with pictures` **4/377** 周第一；距 Pin 7（10-27）约 1 个月 — 顺势加推。
+**动机：** 12-10 GSC — 图页 7d **35**/4,370（↑26）；词 `with pictures` **4/330**；继续回推图页。
 
 **Title:**
 ```
@@ -251,7 +252,7 @@ Confirm artwork in your owner’s manual for your make/year.
 ```
 
 **Board suggestion:** Car Tips & Dashboard Warning Lights  
-**备注：** 先发 Quora #34（刹车）；本 Pin 可同日或隔 1 天发。
+**备注：** ✅ 12-10 已发；同日 Quora #36。
 
 ---
 
