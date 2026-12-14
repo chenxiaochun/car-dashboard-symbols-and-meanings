@@ -1,7 +1,7 @@
 # Quora 一键复制 — 问题 + 回答
 
 > 你手动发布即可。建议 **每天 1–2 条**，链接放在文末当 reference，不要每条都带链。  
-> **进度（2026-12-10）：** #1–3、#5–36 ✅ · #4 ⛔ · Reddit #1–10 ✅ · **Pin 8 ✅**
+> **进度（2026-12-14）：** #1–3、#5–37 ✅ · #4 ⛔ · Reddit #1–10 ✅ · Pin 8 ✅
 
 ---
 
@@ -9,6 +9,7 @@
 
 | 优先级 | 主题 | 状态 |
 |--------|------|------|
+| **37** | brake warning light comes on — what to do immediately（刹车行动） | ✅ **2026-12-14 已发** |
 | **36** | coolant temperature light comes on — what to do（冷却液行动） | ✅ **2026-12-10 已发** |
 | **35** | temperature warning light / coolant symbol（冷却液符号） | ✅ **2026-11-30 已发** |
 | **34** | red exclamation point on dashboard（刹车符号） | ✅ **2026-11-27 已发** |
@@ -44,6 +45,42 @@
 | 5 | 油压灯（有油还亮） | ✅ 2026-06-11 已发 |
 | 6 | ABS + 刹车灯 | ✅ 2026-06-12 已发 |
 | **8** | 电瓶灯行驶中闪烁 | ✅ 2026-07-06 已发 |
+
+---
+
+## 3️⃣7️⃣ brake warning light comes on — what to do ✅ 已发（2026-12-14）
+
+**问题：** What should you do immediately if while driving your brake warning light comes on?  
+**链接：** https://www.quora.com/What-should-you-do-immediately-if-while-driving-your-brake-warning-light-comes-on  
+**答案：** https://www.quora.com/What-should-you-do-immediately-if-while-driving-your-brake-warning-light-comes-on/answer/Chen-Xiaochun  
+**链到：** `brake-warning-light`  
+**动机：** 12-14 GSC — 刹车 7d **1**/1,387 · CTR **0.1%** · 均排 **9.1**；#34 讲红感叹号=哪个符号，本条专讲「行驶中亮了立刻怎么做」。与 #19/#20 错开。
+
+**回答（复制粘贴）：**
+
+```
+Treat a red brake warning (circle with ! / the word BRAKE) while driving as check-now — not ignore-and-hope.
+
+Do this immediately:
+1. Ease off smoothly. Don’t slam the pedal unless you must stop for traffic.
+2. Confirm the parking brake / EPB is fully released (and the switch isn’t stuck).
+3. Note pedal feel: soft, sinking, spongy, or much longer stopping distance → pull over safely ASAP and don’t keep highway speeds.
+4. If the pedal still feels firm and the car stops normally, get to a safe spot soon and check brake fluid level when parked (look for leaks under the car).
+5. ABS letters alone (amber) ≠ the same light — normal braking often still works; red circle-with-! is the higher-urgency brake-system warning.
+
+Don’t confuse:
+• Amber ABS → anti-lock may be offline; still treat seriously, but different from red BRAKE / circle-!
+• Amber horseshoe / U-shape → TPMS tire pressure, not the brake hydraulic warning
+• Steering-wheel-with-! → usually EPS / voltage, not the main brake light
+• Triangle with ! → general caution on some cars — not always the brake symbol
+
+More on the red circle-with-! / BRAKE warning light:
+https://warninglightfinder.com/symbols/brake-warning-light/
+
+Was yours red circle-with-!, the word BRAKE, or amber ABS only — and how did the pedal feel?
+```
+
+**备注：** ✅ 已发。观察至 ~01-04。站内不动。
 
 ---
 

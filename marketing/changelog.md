@@ -5,6 +5,25 @@
 
 ---
 
+## 2026-12-14
+
+### seo — GSC 自查；外链 Quora #37（刹车行动）；站内不动
+
+**全站 28d：** **505 / 9.95万 / 0.5% / 7.8**（↑ 12-10：434 / 8.93万）  
+**全站 7d：** **163 / 3.02万 / 0.5% / 8.1**（↑148；排名略软 8→8.1）  
+数据约至 **12/12**，上次更新约 3.5 小时前。
+
+**页面 7d：** TC 52/1.0万@6.0 · 图页 **48**/4,495 · **1.1%**@7.5（↑35）· 变速箱 17 · TPMS 12 · 气囊 8/1,625 · 低油 7/2,251·0.3% · 冷却液 **6**/1,989·**0.3%**@**14.5** · 油压 5 · **刹车 1**/1,387·**0.1%**@9.1  
+**词 7d：** with pictures / squiggly 簇 / transmission light symbol 有点
+
+**站内：** 不动（冷却液 #35/title 观察到 ~12-21；#36 观察 ~12-31）  
+**外链：** **Quora #37 ✅** https://www.quora.com/What-should-you-do-immediately-if-while-driving-your-brake-warning-light-comes-on/answer/Chen-Xiaochun
+
+**文件：** `paste-today.md` · `quora-ready-to-paste.md`  
+**备注：** 图页 CTR 已健康；刹车为本周最大 CTR 坑 → 外链已发；#37 观察至 ~01-04。
+
+---
+
 ## 2026-12-10
 
 ### seo — GSC 自查；外链 Pin 8 + Quora #36（冷却液）；站内不动
