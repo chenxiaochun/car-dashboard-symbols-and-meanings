@@ -1,7 +1,7 @@
 # Quora 一键复制 — 问题 + 回答
 
 > 你手动发布即可。建议 **每天 1–2 条**，链接放在文末当 reference，不要每条都带链。  
-> **进度（2026-12-14）：** #1–3、#5–37 ✅ · #4 ⛔ · Reddit #1–10 ✅ · Pin 8 ✅
+> **进度（2026-12-18）：** #1–3、#5–38 ✅ · #4 ⛔ · Reddit #1–10 ✅ · Pin 8 ✅
 
 ---
 
@@ -9,6 +9,7 @@
 
 | 优先级 | 主题 | 状态 |
 |--------|------|------|
+| **38** | low fuel light — how much gas left / how far（低油剩油） | ✅ **2026-12-18 已发** |
 | **37** | brake warning light comes on — what to do immediately（刹车行动） | ✅ **2026-12-14 已发** |
 | **36** | coolant temperature light comes on — what to do（冷却液行动） | ✅ **2026-12-10 已发** |
 | **35** | temperature warning light / coolant symbol（冷却液符号） | ✅ **2026-11-30 已发** |
@@ -45,6 +46,40 @@
 | 5 | 油压灯（有油还亮） | ✅ 2026-06-11 已发 |
 | 6 | ABS + 刹车灯 | ✅ 2026-06-12 已发 |
 | **8** | 电瓶灯行驶中闪烁 | ✅ 2026-07-06 已发 |
+
+---
+
+## 3️⃣8️⃣ low fuel light — how much gas left ✅ 已发（2026-12-18）
+
+**问题：** How much gas is left in your tank when the "low fuel" light comes on?  
+**链接：** https://www.quora.com/How-much-gas-is-left-in-your-tank-when-the-low-fuel-light-comes-on  
+**答案：** https://www.quora.com/How-much-gas-is-left-in-your-tank-when-the-low-fuel-light-comes-on/answer/Chen-Xiaochun  
+**链到：** `low-fuel-warning-light`  
+**动机：** 12-18 GSC — 低油 7d **8**/2,703 · CTR **0.3%** · 均排 **7.3**（展高排好 CTR 弱）；#18 讲符号含义，本条专讲「亮了还剩多少/能开多远」。
+
+**回答（复制粘贴）：**
+
+```
+There isn’t one universal gallon/liter number — makers set the low-fuel (fuel-pump) light to trip when you’re into reserve, not at a fixed “2 gallons left for every car.”
+
+Practical ranges you’ll see:
+• Many petrol cars: roughly 1–3 gallons (about 4–12 L) left when the amber pump icon comes on — often ~30–50+ miles / ~50–80+ km if you drive gently, sometimes less in city traffic or hills.
+• Some clusters show a DTE / “miles to empty” estimate; treat that as a guess that swings with speed, load, and A/C.
+• Diesels: don’t plan to run dry — air/sediment in the lines can make restarting after a fill harder.
+
+What to do when the light comes on:
+1. Plan the next safe station — don’t treat reserve as a challenge.
+2. Note the icon: amber fuel-pump (gas station pump), sometimes with a tiny triangle pointing to the filler side — not the red oil-can.
+3. If it flickers only on hills then goes out on flat ground, that’s often fuel slosh near empty.
+4. If it stays on after a full fill, suspect the level sender / cluster, not “still empty.”
+
+More on the low fuel warning light symbol and first steps:
+https://warninglightfinder.com/symbols/low-fuel-warning-light/
+
+Does yours show estimated miles/km when it lights, or just the pump with no range?
+```
+
+**备注：** ✅ 已发。观察至 ~01-08。站内不动（不追低油精确 title）。
 
 ---
 
@@ -750,9 +785,9 @@ Does yours show estimated miles/km when it comes on, or just the pump icon with 
 
 </details>
 
-**备用问题（下次低油再发时可用，勿与上条重复）：**  
+**备用问题：**  
 https://www.quora.com/How-much-petrol-remains-after-the-indication-of-a-warning-symbol-yellow-colored-tank-symbol-in-the-Ford-Ecosport  
-→ 同样链 `low-fuel-warning-light`，回答侧重「黄泵/黄箱符号 = 低油；剩油因车而异，别当精确倒计时」。
+→ 仍可用（Ford 黄箱符号）。**#38（12-18）** 已改用通用题 *How much gas is left…*，勿与 #18/#38 重复发。
 
 ---
 
