@@ -1128,29 +1128,21 @@ export const guides: SymbolGuide[] = [
   {
     pageSlug: "low-fuel-warning-light",
     symbolSlug: "low-fuel-warning",
-    title: "Low Fuel Level Light (Fuel Pump Symbol) — How Far Can You Drive?",
+    title: "Low Fuel Level Warning: What It Means and What to Do",
     metaDescription:
-      "Low fuel level meaning: amber fuel-pump icon when the tank is near reserve. How far you may still drive, what the symbol looks like, and what to do before it runs dry.",
+      "Seeing ‘Low Fuel Level’ or an amber fuel-pump light? Learn what the dashboard warning means, when to refuel, and what to check if it stays on after filling up.",
     eyebrow: "Fuel warning",
     h1: "Low Fuel Warning Light Meaning",
     summary:
-      "Low fuel level on the dash means the tank is getting empty. The amber fuel-pump light is your cue to refuel soon — running dry can leave you stranded and, on some vehicles, make restarting harder after filling up.",
+      "“Low Fuel Level” or “Fuel Level Low” on the dashboard means your car estimates that little fuel remains. You may also see an amber fuel-pump icon. Refuel at the next safe opportunity rather than relying on the last few miles of estimated range.",
     colorText: "Amber or yellow",
     canDriveText: "Yes, refuel soon",
     urgency: "Low to medium",
     sections: [
       {
-        title: "What it means",
-        body: "A low fuel level warning usually shows as a fuel-pump icon. It appears before the tank is completely empty, giving you time to reach a station. Remaining range varies widely by vehicle and driving style."
-      },
-      {
         title: "What does low fuel level mean on the dashboard?",
-        body: "Low fuel level (sometimes worded as “fuel level low” in the cluster message) means the sender estimates the tank is near reserve. It is an amber fuel-pump symbol on most cars — not a red stop-now light. Plan to refuel at the next safe station; do not treat the last miles as guaranteed. If the pump light stays on after a full fill, the fuel-level sender or cluster may be faulty."
-      },
-      {
-        title: "What does fuel level low meaning on the dashboard?",
         body:
-          "Fuel level low meaning is the same warning as low fuel level: the cluster estimates the tank is near reserve. You will usually see an amber fuel-pump icon, sometimes with a short message such as “Fuel level low.” It is not the oil-can light and not a red stop-now fault. Refuel at the next safe station; remaining range is an estimate, not a guarantee. If the message or pump light stays on after a full fill, have the fuel-level sender checked."
+          "“Low Fuel Level” and “Fuel Level Low” are two ways of saying the same thing: the tank is getting close to empty. The warning typically appears before you run out, but it does not tell you exactly how much fuel or range you have left. If the message or fuel-pump light stays on after you fill the tank, have the fuel gauge or fuel-level sensor checked."
       },
       {
         title: "Which symbol warns that you are low on fuel?",
@@ -1177,7 +1169,7 @@ export const guides: SymbolGuide[] = [
       },
       {
         title: "How far can you go?",
-        body: "Some cars have 30–50 miles of reserve after the light appears, but this is not guaranteed. Highway driving, cold weather, and heavy loads use more fuel. Treat the light as a prompt to refuel, not a precise countdown."
+        body: "There is no standard distance you can drive once the low fuel light comes on. Reserve varies by vehicle, and actual range depends on driving conditions. Treat the dashboard range as an estimate and refuel at the next safe opportunity."
       },
       {
         title: "Low fuel light vs oil light",
@@ -1191,14 +1183,9 @@ export const guides: SymbolGuide[] = [
           "Low fuel level means the tank is near reserve. On most cars the amber fuel-pump light comes on before the tank is empty so you can reach a station. Refuel soon; remaining miles are not guaranteed."
       },
       {
-        question: "What does fuel level low mean on the dashboard?",
+        question: "Why is the low fuel warning still on after I filled up?",
         answer:
-          "“Fuel level low” is the same idea as the low fuel warning: estimated fuel is low. Match the fuel-pump symbol (not the oil can). Drive carefully to the next station and fill up. If it stays on after a full tank, check the fuel-level sender."
-      },
-      {
-        question: "What does fuel level low meaning on the dashboard?",
-        answer:
-          "Fuel level low meaning on the dashboard = the tank is near reserve. On most cars that shows as an amber fuel-pump light or a “fuel level low” cluster message. Refuel soon; do not treat the last miles as guaranteed. If it stays on after you fill up, the fuel-level sender may be faulty."
+          "If the tank is full but the warning stays on, the fuel gauge may be getting an incorrect reading. Have the fuel-level sensor and gauge checked."
       },
       {
         question: "Which symbol warns that you are low on fuel?",
@@ -1213,7 +1200,7 @@ export const guides: SymbolGuide[] = [
       {
         question: "How far can you drive with the low fuel light on?",
         answer:
-          "Often tens of miles remain, but reserve varies by car, speed, hills, A/C, and load. Do not treat any number as guaranteed. Use the estimated range on the dash if shown, then refuel at the next safe station. Running dry can leave you stranded and, on some diesels, complicate restart after filling."
+          "There is no guaranteed range after the light comes on. Use the dashboard range as a rough estimate if available, and refuel at the next safe opportunity."
       },
       {
         question: "Is it bad to run the tank to empty?",
