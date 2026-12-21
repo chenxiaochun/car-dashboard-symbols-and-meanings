@@ -603,20 +603,15 @@ export const guides: SymbolGuide[] = [
     eyebrow: "Tyre and tire warning",
     h1: "Tire Pressure Warning Light Meaning",
     summary:
-      "The tire pressure warning light — often called TPMS or the horseshoe dashboard symbol — usually means a tire may be underinflated or a pressure sensor needs attention. A steady amber light often points to low air; a flashing light at startup for 60–90 seconds then staying on often points to a sensor or system fault.",
+      "The tire pressure symbol is usually an amber horseshoe or U-shape with an exclamation mark. If it stays on, check the cold tire pressures against the sticker inside the driver’s door. If it flashes at startup and then stays on, see the TPMS fault guidance below.",
     colorText: "Amber or yellow",
     canDriveText: "Slowly, if not flat",
     urgency: "Check soon",
     sections: [
       {
-        title: "What it means",
+        title: "What does the tyre pressure symbol look like?",
         body:
-          "The tire pressure monitoring system (TPMS) warns when a tire falls below a set threshold or when a sensor stops reporting believable data. On most dashboards the icon looks like a horseshoe, U-shape, or flat tire outline with an exclamation mark in the center — drivers often search for it as the horseshoe light or tyre pressure symbol. Low pressure reduces grip, wears tires faster, and can overheat a tire at highway speed. The light is usually amber or yellow, not red, but you should still check pressures before continuing."
-      },
-      {
-        title: "Horseshoe symbol on the dashboard",
-        body:
-          "A horseshoe symbol on the dashboard (also described as a U-shape or flat-tire outline with !) is almost always the TPMS tire-pressure warning — amber or yellow, not the red brake circle with !. Match the open U / horseshoe shape first; if you see a full circle with ! or BRAKE text in red, that is the brake system, not tires. When the horseshoe light is on, check cold pressures with a gauge and inflate to the door-jamb placard before assuming a sensor fault."
+          "Look for an open U-shaped tire outline with a ! in the middle. That’s the tire pressure monitoring system (TPMS) symbol. A red ! inside a closed circle, or a red BRAKE light, is a different warning. A steady TPMS light doesn’t tell you whether you have a puncture: check each tire with a gauge, even if none looks flat."
       },
       {
         title: "Flashing vs steady TPMS light",
