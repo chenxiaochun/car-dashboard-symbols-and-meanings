@@ -256,6 +256,37 @@ Confirm artwork in your owner’s manual for your make/year.
 
 ---
 
+## Pin 9 — Dashboard Chart（CTR/排名回推）✅ 已发（12-25）
+
+**Pin URL:** https://www.pinterest.com/pin/1055249756462091425/  
+**File:** `pinterest-dashboard-warning-lights-chart.png`（与 Pin 7/8 同图，可重发）  
+**Destination link:** https://warninglightfinder.com/dashboard-warning-lights-chart/  
+**动机：** 12-25 GSC — 图页 7d **27**/5,040 · CTR **0.5%** · 均排 **9.2**（12-18：39 / 1% / 6.9）；词 `what does this light mean` **2/13**；距 Pin 8（12-10）约 2 周。
+
+**Title:**
+```
+What Does This Dashboard Light Mean? Car Symbols With Pictures
+```
+
+**Description:**
+```
+What does this dashboard light mean?
+
+1. Match the picture — oil can ≠ fuel pump ≠ horseshoe ≠ red circle with !
+2. Check color — red = stop/check soon; amber = inspect soon; green/blue = usually a feature on
+3. Confirm in your owner’s manual for your make/year
+
+Free printable chart with pictures:
+https://warninglightfinder.com/dashboard-warning-lights-chart/
+
+#dashboardsymbols #withpictures #warninglights #cartips #printablechart #carsafety #warninglightfinder
+```
+
+**Board suggestion:** Car Tips & Dashboard Warning Lights  
+**备注：** ✅ 12-25 已发；链图页。
+
+---
+
 ## Posting checklist
 
 1. Pinterest → **Create** → upload image  
