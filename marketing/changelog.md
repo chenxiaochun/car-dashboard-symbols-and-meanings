@@ -5,6 +5,26 @@
 
 ---
 
+## 2026-12-31
+
+### seo — GSC 自查；外链 Quora #39 回推图页；站内不动
+
+**全站 28d：** **742 / 15.0万 / 0.5% / 7.6**（↑ 12-28：702 / 14.1万）  
+**全站 7d：** **220 / 4.55万 / 0.5% / 7.6**（点持平 220；展略升；排名 7.2→**7.6**）  
+数据约至 **12/29**，上次更新约 3 小时前。
+
+**页面 7d：** TC **91**/1.55万@4.7 · 图页 **25**/4,151·**0.6%**@**11.0**（12-28：29/0.7%@9.8）· 变速箱 25·1.2%@6.2 · 动力转向 21 · **低油 11**/4,750·**0.2%**@6.6 · TPMS 10 · **刹车 9**/2,140·**0.4%**@7.8 · 油位 7 · 气囊 6 · **冷却液 5**/2,700·**0.2%**@**11.9** · 油压 5 · 首页 4  
+**词 7d：** with pictures **4/301**@5.8 · `lights meaning with pictures` **0/136**@**4.1** · squiggly 簇 · `low fuel` **0/147** · `low fuel level` **0/108**  
+**词 28d：** with pictures **10/1,317** · lights meaning with pictures **5/575**
+
+**站内：** 不动（图页 12/25 后日点 6→2–3、排名掉到 11；冷却液排名仍 ~12 不改 title；低油 #38 观察至 ~01-08；刹车 #37 观察至 ~01-04）  
+**外链：** **Quora #39 ✅** https://www.quora.com/What-do-the-different-dashboard-warning-lights-mean-and-which-ones-mean-you-should-stop-driving-immediately/answer/Chen-Xiaochun
+
+**文件：** `paste-today.md` · `quora-ready-to-paste.md`  
+**备注：** 全站 28d 续涨；本周回落点是图页。Pin 9 仅约 4 天，先用 Quora 补一条，不改 title。#39 观察至 ~01-21。
+
+---
+
 ## 2026-12-28
 
 ### seo — GSC 自查；站内不动；外链先观察

@@ -1,7 +1,7 @@
 # Quora 一键复制 — 问题 + 回答
 
 > 你手动发布即可。建议 **每天 1–2 条**，链接放在文末当 reference，不要每条都带链。  
-> **进度（2026-12-28）：** #1–3、#5–38 ✅ · #4 ⛔ · Reddit #1–10 ✅ · Pin 8 ✅ · **Pin 9 ✅** · 本轮只记 GSC，外链先观察
+> **进度（2026-12-31）：** #1–3、#5–39 ✅ · #4 ⛔ · Reddit #1–10 ✅ · Pin 8 ✅ · **Pin 9 ✅**
 
 ---
 
@@ -9,6 +9,7 @@
 
 | 优先级 | 主题 | 状态 |
 |--------|------|------|
+| **39** | dashboard warning lights — which ones mean stop immediately（图页） | ✅ **2026-12-31 已发** |
 | **38** | low fuel light — how much gas left / how far（低油剩油） | ✅ **2026-12-18 已发** |
 | **37** | brake warning light comes on — what to do immediately（刹车行动） | ✅ **2026-12-14 已发** |
 | **36** | coolant temperature light comes on — what to do（冷却液行动） | ✅ **2026-12-10 已发** |
@@ -46,6 +47,41 @@
 | 5 | 油压灯（有油还亮） | ✅ 2026-06-11 已发 |
 | 6 | ABS + 刹车灯 | ✅ 2026-06-12 已发 |
 | **8** | 电瓶灯行驶中闪烁 | ✅ 2026-07-06 已发 |
+
+---
+
+## 3️⃣9️⃣ dashboard warning lights — which mean stop immediately ✅ 已发（2026-12-31）
+
+**问题：** What do the different dashboard warning lights mean, and which ones mean you should stop driving immediately?  
+**链接：** https://www.quora.com/What-do-the-different-dashboard-warning-lights-mean-and-which-ones-mean-you-should-stop-driving-immediately  
+**答案：** https://www.quora.com/What-do-the-different-dashboard-warning-lights-mean-and-which-ones-mean-you-should-stop-driving-immediately/answer/Chen-Xiaochun  
+**链到：** `dashboard-warning-lights-chart`  
+**动机：** 12-31 GSC — 图页 7d **25**/4,151 · CTR **0.6%** · 均排 **11.0**（12-28：29/0.7%@9.8）；`lights meaning with pictures` **0/136**@4.1。与 #26（different warning lights mean）/#31（pictures not words）错开，专答「哪些要马上停」。现有高赞答偏「没有灯需要马上停」，需纠正。
+
+**回答（复制粘贴）：**
+
+```
+Most dash lights do not mean “stop this second,” but a few red ones do mean stop driving immediately once you can pull over safely.
+
+Stop soon / don’t keep driving hard if a RED warning stays on:
+• Oil can = oil pressure. Low pressure can ruin an engine quickly, even if the dipstick later looks full.
+• Thermometer or coolant waves = overheating. Pull over, shut off, and don’t open a hot cap.
+• Circle with ! or BRAKE = brake system. If the pedal feels soft, or the light stays on with the parking brake released, don’t continue a highway trip.
+• Battery / charging light while driving = the charging system isn’t keeping up. You may only have a short distance before the car dies.
+
+Usually you can finish a short, gentle trip and then get it checked for many AMBER lights:
+• Engine outline = check engine, if it is steady. A flashing check-engine light is more urgent — ease off.
+• Horseshoe / TPMS, ABS, traction-control squiggles, and the fuel pump.
+
+Green or blue lights are often just status (high beams, cruise). Color first, then shape. If you don’t recognize the icon, match it on a picture chart, then confirm in the owner’s manual for your car.
+
+Common dashboard warning lights with pictures, grouped by color and urgency:
+https://warninglightfinder.com/dashboard-warning-lights-chart/
+
+Was yours a steady red light, or an amber one that came on while driving?
+```
+
+**备注：** 2026-12-31 已发（Chen Xiaochun）。观察约 1–3 周（至 ~01-21）。站内不动。
 
 ---
 
